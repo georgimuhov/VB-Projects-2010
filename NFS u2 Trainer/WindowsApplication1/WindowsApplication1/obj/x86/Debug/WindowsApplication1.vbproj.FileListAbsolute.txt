@@ -1,0 +1,22 @@
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Form1.resources
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\ResGen.read.1.tlog
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\ResGen.write.1.tlog
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\eventoZz\AppData\Local\Temporary Projects\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\ResGen.read.1.tlog
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\ResGen.write.1.tlog
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\bin\Debug\nfsu2lt.exe
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\bin\Debug\nfsu2lt.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\bin\Debug\nfsu2lt.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\nfsu2lt.Form1.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\nfsu2lt.Resources.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\nfsu2lt.exe
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\nfsu2lt.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\NFS u2 Trainer\WindowsApplication1\WindowsApplication1\obj\x86\Debug\nfsu2lt.pdb

@@ -1,0 +1,39 @@
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Release\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Release\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Release\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\ResolveAssemblyReference.cache
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.vbproj.GenerateResource.Cache
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Form1.resources
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.frmDownload.resources
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Resources.resources
+C:\Users\eventoZz\Desktop\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Desktop\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Desktop\PlovdivCenterCamera.xml
+C:\Desktop\PlovdivCenterCamera.exe
+C:\Desktop\PlovdivCenterCamera.pdb
+C:\Desktop\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\ResolveAssemblyReference.cache
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Form1.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.frmDownload.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Resources.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\ResGen.read.1.tlog
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\ResGen.write.1.tlog
+C:\Users\eventoZz\Visual Basic\VB2010Project\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Visual Basic\VB2010Project\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Visual Basic\VB2010Project\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Programs\Desktop\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Programs\Desktop\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Programs\Desktop\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Form1.resources
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.frmDownload.resources
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera1.Resources.resources
+C:\Users\eventoZz\Programs\Visual\Visual Studio 2010\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Release\PlovdivCenterCamera.vbproj.GenerateResource.Cache

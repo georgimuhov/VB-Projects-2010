@@ -1,0 +1,5 @@
+c:\users\eventozz\documents\visual studio 2010\Projects\Indject\Indject\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\eventozz\documents\visual studio 2010\Projects\Indject\Indject\obj\x86\Debug\Indject.Form1.resources
+c:\users\eventozz\documents\visual studio 2010\Projects\Indject\Indject\obj\x86\Debug\Indject.Resources.resources
+c:\users\eventozz\documents\visual studio 2010\Projects\Indject\Indject\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\eventozz\documents\visual studio 2010\Projects\Indject\Indject\obj\x86\Debug\GenerateResource.write.1.tlog

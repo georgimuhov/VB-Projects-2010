@@ -1,0 +1,14 @@
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\bin\Debug\SwarsReject.exe
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\bin\Debug\SwarsReject.pdb
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\bin\Debug\SwarsReject.xml
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.Form1.resources
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.Resources.resources
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.exe
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.xml
+c:\users\eventozz\documents\visual studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.pdb
+C:\Users\Constructor\Documents\Visual Studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.exe
+C:\Users\Constructor\Documents\Visual Studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.xml
+C:\Users\Constructor\Documents\Visual Studio 2010\Projects\SwarsReject\SwarsReject\obj\x86\Debug\SwarsReject.pdb

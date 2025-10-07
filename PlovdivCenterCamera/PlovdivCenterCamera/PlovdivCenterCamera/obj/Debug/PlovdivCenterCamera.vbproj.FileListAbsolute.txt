@@ -1,0 +1,11 @@
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Debug\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Debug\PlovdivCenterCamera.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\bin\Debug\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera1.Form1.resources
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera1.frmDownload.resources
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera1.Resources.resources
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera.vbproj.GenerateResource.Cache
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera.exe
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera.xml
+C:\Users\eventoZz\Documents\Visual Studio 2008\Projects\PlovdivCenterCamera\PlovdivCenterCamera\PlovdivCenterCamera\obj\Debug\PlovdivCenterCamera.pdb

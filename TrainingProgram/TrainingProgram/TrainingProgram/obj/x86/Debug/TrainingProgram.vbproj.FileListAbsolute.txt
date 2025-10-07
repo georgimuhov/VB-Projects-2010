@@ -1,0 +1,23 @@
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\bin\Debug\TrainingProgram.exe
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\bin\Debug\TrainingProgram.pdb
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\bin\Debug\TrainingProgram.xml
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\TrainingProgram.Form1.resources
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\TrainingProgram.Resources.resources
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\ResGen.read.1.tlog
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\ResGen.write.1.tlog
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\TrainingProgram.exe
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\TrainingProgram.xml
+C:\Users\eventoZz\AppData\Local\Temporary Projects\TrainingProgram\obj\x86\Debug\TrainingProgram.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.exe
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\bin\Debug\TrainingProgram.exe
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\bin\Debug\TrainingProgram.pdb
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\bin\Debug\TrainingProgram.xml
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.Form1.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.Resources.resources
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\ResGen.read.1.tlog
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\ResGen.write.1.tlog
+C:\Users\eventoZz\Documents\Visual Studio 2010\Projects\TrainingProgram\TrainingProgram\TrainingProgram\obj\x86\Debug\TrainingProgram.Form2.resources
